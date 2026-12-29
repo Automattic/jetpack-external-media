@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Format media counts with locale-aware number separators.
+- Format the count of images being inserted with locale-aware number separators.
 
 ## [0.10.0] - 2026-12-28
 ### Changed
